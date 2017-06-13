@@ -65,6 +65,10 @@ b. Named entity recognizer (NER)
 c. Co-reference resolution system 
 d. Sentiment Analysis
 
+POS tagger & NER processing console sample output
+
+![posner](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/nerandpos.JPG)
+
 
 
 
