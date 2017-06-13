@@ -28,4 +28,31 @@ Co-reference resolution system:
 
 [CHAIN1-["The dog" in sentence 1], CHAIN2-["John in the park" in sentence 1], CHAIN3-["the park" in sentence 1]
 
+Input :
+The little bear saw the fine fat trout in the rocky brook.
+
+POS tagger:
+The -DT,
+little -JJ,
+bear -NN,
+saw -VBD,
+fine -JJ,
+fat -JJ,
+trout -NNS,
+in -IN,
+rocky -JJ,
+brook -NN.
+
+
+NER:
+bear - animal,
+trout -fish,
+rocky - material
+brook - stream of water
+
+Co-reference resolution system:
+
+[CHAIN1-["The little bear" in sentence 1], CHAIN2-["the fine fat trout in the rocky brook" in sentence 1], CHAIN3-["the rocky brook" in sentence 1]]
+
+
 
