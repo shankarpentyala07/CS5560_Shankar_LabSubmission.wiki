@@ -80,3 +80,9 @@ Resulting Sentiment of the data set is negative as shown below:
 
 # Task3:
 
+Building Q&A system by making use of core nlp techniques:
+
+
+DrawBacks:
+ 
+
