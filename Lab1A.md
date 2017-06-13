@@ -1,6 +1,6 @@
 # Task 1:
 
-Create a Scala project In IntelliJ using Scala and SBT. and use in it in your project.
+Create a Scala project In IntelliJ using Scala and SBT and use in it in your project.
 ![scala1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/scala1.JPG)
 
 Added the library joda-time which gives us the time stamp for extracting date and time.
