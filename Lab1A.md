@@ -34,6 +34,23 @@ Create ZenHub Tool Account.
 a. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
 b. Add some useful information about your project from analytics graph to Wiki Page.
 
+Analytics Graphs for:
+
+Iteration 1:
+
+![Iteration1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575820)
+
+Iteration 2:
+
+![Iteration2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575821)
+
+Iteration 3:
+
+![Iteration3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575822)
+
+
+
+
 
 
 
