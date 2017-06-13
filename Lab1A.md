@@ -38,28 +38,19 @@ Analytics Graphs for:
 
 Iteration 1:
 
-![Iteration1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575820)
+![Iteration1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/Iteration1.JPG)
+
 
 Iteration 2:
 
-![Iteration2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575821)
+![Iteration2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/Iteration2.JPG)
+
+
 
 Iteration 3:
 
-![Iteration3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/issues#reports?report=burndown&milestoneId=2575822)
+![Iteration3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/Iteration3.JPG)
 
+Velocity Tracking:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![velocitytracking](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/VelocityTracking.JPG)
