@@ -65,6 +65,10 @@ b. Named entity recognizer (NER)
 c. Co-reference resolution system 
 d. Sentiment Analysis
 
+*code for pos & NER & sentiment detection*
+![task21](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/task2code1nerposcoref.JPG)
+
+
 *POS tagger & NER processing console sample output*
 
 ![posner](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/nerandpos.JPG)
@@ -73,6 +77,11 @@ d. Sentiment Analysis
 *Screenshot of Coref of the data set:*
 
 ![coref](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/coref.JPG)
+
+*sentiment Analysis*
+
+![sentimenttask2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/sentimenttask2.JPG)
+
 
 *Resulting Sentiment of the data set is negative as shown below:*
 
@@ -92,11 +101,12 @@ Design -
 
 *2.This rawdata is processed for Name entity recognition one of the core NLP technique and the processed data is stored in the HashMap of the structure HashMap<String,Hashset<String>>,where ner is the key and the values are the data identified under each entity.*
 
-![hashmap](![hasmap](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/hashmap.JPG)
+![hashmap](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/hashmap.JPG)
 
 
 *3.The Questions are parsed using the stringtokenizer and each token identified is checked for equality to any of the key in the HashMap.If found then the answer is returned as the values.*
 
+![tokencode](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/stringtokenizer.JPG)
 
 *Q&A system example:*
 
