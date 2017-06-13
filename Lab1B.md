@@ -11,17 +11,17 @@ The dog saw John in the park
 
 POS tagger:
 
-The - DT
-dog - NN
-saw - VBD
-John - NNP
-in - IN
+The - DT,
+dog - NN,
+saw - VBD,
+John - NNP,
+in - IN,
 park - NN
 
 NER : 
 
-dog - animal
-John - Person
+dog - animal,
+John - Person,
 park - Location
 
 Co-reference resolution system:
