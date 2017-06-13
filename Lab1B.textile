@@ -6,10 +6,10 @@ a. Part-of-speech (POS) tagger
 b. Named entity recognizer (NER)
 c. Co-reference resolution system
 
-Input : 
+*Input* : 
 The dog saw John in the park
 
-POS tagger:
+*POS tagger:* 
 
 The - DT,
 dog - NN,
@@ -18,20 +18,20 @@ John - NNP,
 in - IN,
 park - NN
 
-NER : 
+*NER:*
 
 dog - animal,
 John - Person,
 park - Location
 
-Co-reference resolution system:
+*Co-reference resolution system:*
 
-[CHAIN1-["The dog" in sentence 1], CHAIN2-["John in the park" in sentence 1], CHAIN3-["the park" in sentence 1]
+No coreference for any word
 
-Input :
+*Input:*
 The little bear saw the fine fat trout in the rocky brook.
 
-POS tagger:
+*POS tagger:*
 
 The -DT,
 little -JJ,
@@ -45,16 +45,16 @@ rocky -JJ,
 brook -NN.
 
 
-NER:
+*NER:*
 
 bear - animal,
 trout -fish,
 rocky - material
 brook - stream of water
 
-Co-reference resolution system:
+*Co-reference resolution system:*
 
-[CHAIN1-["The little bear" in sentence 1], CHAIN2-["the fine fat trout in the rocky brook" in sentence 1], CHAIN3-["the rocky brook" in sentence 1]]
+No coreference found
 
 # Task2
 
@@ -65,61 +65,84 @@ b. Named entity recognizer (NER)
 c. Co-reference resolution system 
 d. Sentiment Analysis
 
-POS tagger & NER processing console sample output
+*POS tagger & NER processing console sample output*
 
 ![posner](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/nerandpos.JPG)
 
 
-Screenshot of Coref of the data set:
+*Screenshot of Coref of the data set:*
 
 ![coref](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/coref.JPG)
 
-Resulting Sentiment of the data set is negative as shown below:
+*Resulting Sentiment of the data set is negative as shown below:*
 
 ![sentiment](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/sentiment.JPG)
 
 # Task3:
 
 Building Q&A system by making use of core nlp techniques:
-Programming language - Java.
+
+*Programming language - Java.*
+
 Design - 
-1.Firstly,the raw dataset present in the text file is processed using bufferedreader.
+
+*1.Firstly,the raw dataset present in the text file is processed using bufferedreader.*
 
 ![readingfile](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/rawdataprocessing.JPG)
 
-2.This rawdata is processed for Name entity recognition one of the core NLP technique and the processed data is stored in the HashMap of the structure HashMap<String,Hashset<String>>,where ner is the key and the values are the data identified under each entity.
+*2.This rawdata is processed for Name entity recognition one of the core NLP technique and the processed data is stored in the HashMap of the structure HashMap<String,Hashset<String>>,where ner is the key and the values are the data identified under each entity.*
 
 ![hashmap](![hasmap](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/hashmap.JPG)
 
 
-3.The Questions are parsed using the stringtokenizer and each token identified is checked for equality to any of the key in the HashMap.If found then the answer is returned as the values.
+*3.The Questions are parsed using the stringtokenizer and each token identified is checked for equality to any of the key in the HashMap.If found then the answer is returned as the values.*
 
-Q&A system example:
+
+*Q&A system example:*
 
 Enter Q to ask questions,Enter BYE to quit
+
 Q
+
 Please go ahead and enter your question
+
 Which organization or franchise conducted the cricket match?
+
 [Kiwis]
+
 Enter Q to ask questions,Enter BYE to quit
+
 Q
+
 Please go ahead and enter your question
+
 what are all the location matches are taking place in between aussies and kiwis?
+
 [Stadium, New, Zealand, Christchurch, Jade, Australia]
+
 Enter Q to ask questions,Enter BYE to quit
+
 Q
+
 Please go ahead and enter your question
+
 who all are the person involved in the matches from both teams?
+
 [Hussey, Sinclair, D, Symonds, G, H, J, K, L, N, Astle, R, Fleming, Chris, Michael, Mills, Glenn, McCullum, Jason, Gillespie, Clarke, Hayden, Tuffey, Brett, Daryl, Kyle, Andrew, Hogg, TuffeyM, Wilson, Marshall, Daniel, Hamish, Brendon, Lee, Adam, Damien, Cairns, Gilchrist, Mike, Craig, Jeff, McGrath, Martyn, Ponting, Vettori, McMillan, Stephen]
+
 Enter Q to ask questions,Enter BYE to quit
+
 BYE
 
 Screenshot of Q&A console:
 
 ![console](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/Q%26A.JPG)
 
-DrawBacks:
+*DrawBacks:*
+
 1.Did not make use of any other core NLP technique other than NER.
+
 2.This Q&A system does not understand whether a player is New Zealand or Australia
+
 3.Cannot differentiate between the scores of the player and the match scheduled dates.
 
