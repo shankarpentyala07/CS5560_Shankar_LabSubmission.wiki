@@ -2,9 +2,12 @@ Task 1:
 Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 ![scala1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/scala1.JPG)
 
-![scala3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignment1A/Documentation/scala3.JPG)
+![scala3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/scala3.JPG)
 
-![scala4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignment1A/Documentation/scala4.JPG)
+![scala4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1A/Documentation/scala4.JPG)
+
+
+
 
 Task 2:
 Create a Python project In PyCharm using Python. Add any library to Python Interpreter and use it in your project
