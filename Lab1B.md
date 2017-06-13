@@ -70,5 +70,13 @@ POS tagger & NER processing console sample output
 ![posner](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/nerandpos.JPG)
 
 
+Screenshot of Coref of the data set:
 
+![coref](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/coref.JPG)
+
+Resulting Sentiment of the data set is negative as shown below:
+
+![sentiment](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/LabAssignment1B/Documentation/sentiment.JPG)
+
+# Task3:
 
