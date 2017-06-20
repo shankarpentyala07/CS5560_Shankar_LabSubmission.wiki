@@ -6,4 +6,4 @@ The little bear saw the fine fat trout in the rocky brook.
 
 ## #Spark Tasks:
 
-# a.Map vs FlatMap
+a.Map vs FlatMap
