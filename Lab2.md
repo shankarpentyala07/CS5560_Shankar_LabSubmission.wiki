@@ -7,45 +7,17 @@ The little bear saw the fine fat trout in the rocky brook.
 ## #Spark Tasks:
 
 a.Map vs FlatMap
+Map Output
+{("The","dog","saw","John","in","the","park"),("The","little","bear","saw","the","fine","fat","trout","in","the","rocky","brook.")}
 
-The task done is to split the input by space
 
 flatMap output : 
-The
+{"The","dog","saw","John","in","the","park","The","little","bear","saw","the","fine","fat","trout","in","the","rocky","brook."}
 
-dog
+b.Map Reduce
 
-saw
+c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
 
-John
+![task13](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Lab2Task13.jpeg)
 
-in
-
-the
-
-park
-
-The
-
-little
-
-bear
-
-saw
-
-the
-
-fine
-
-fat
-
-trout
-
-in
-
-the
-
-rocky
-
-brook.
 
