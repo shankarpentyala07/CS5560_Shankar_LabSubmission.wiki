@@ -17,6 +17,12 @@ flatMap output :
 
 b.Map Reduce
 
+Here I have counted the length of frequency of words
+
+![lab](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Lab2Task12.jpeg)
+
+
+
 c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
 
 ![task13](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Lab2Task13.jpeg)
