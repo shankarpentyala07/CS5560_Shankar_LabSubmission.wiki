@@ -57,3 +57,16 @@ Question & Answering logic using spark filter action
 
 Question & Answering User Interaction:
 
+![1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A1.JPG)
+
+![2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A2.JPG)
+
+![3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A3.JPG)
+
+![4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A4.JPG)
+
+![5](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A5.JPG)
+
+![6](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A6.JPG)
+
+![7](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Q%26A7.JPG)
