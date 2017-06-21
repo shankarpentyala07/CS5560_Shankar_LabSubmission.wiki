@@ -20,4 +20,24 @@ c.Group by Starting Letter (Draw diagram how the spark methods used changes the 
 
 ![task13](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Lab2Task13.jpeg)
 
+#Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
+
+Call the function F from a Spark Transformation function
+
+![Task21](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task2Lab21.JPG)
+
+Write a function Fin Java using CoreNLP to extract Lemmatized Words
+
+![Task22Lab2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task2Lab22.JPG)
+
+output : 
+
+![Task23LAb2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task2Lab2.JPG)
+
+
+
+
+
+
+
 
