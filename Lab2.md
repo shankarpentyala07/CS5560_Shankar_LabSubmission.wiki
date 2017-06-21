@@ -35,10 +35,19 @@ output :
 
 ![Task23LAb2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task2Lab2.JPG)
 
+## #Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
+Calling ner function form map Transformation
 
+![Task31Lab2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task31Lab2.JPG)
 
+Extracting ner entities by using core NLP 
 
+![Task32Lab2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task32Lab2.JPG)
 
+Question & Answering logic using spark filter action
 
+![Task33Lab2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab2/Documentation/Task33Lab2.JPG)
+
+Question & Answering User Interaction:
 
