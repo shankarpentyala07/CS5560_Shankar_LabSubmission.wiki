@@ -134,7 +134,23 @@ Synonyms for : final
 * of 7.401676544272775E-4
 
 c.Try with NGrams 
-Compare the results from (a) , (b) and (c) 
+
+Synonyms for : New Zealand
+* by Hamish 7.477085739495303E-4
+* hitting 10 7.174222302093503E-4
+
+Synonyms for : in the
+* provided the 8.32899605171566E-4
+* their decline 7.846652557382987E-4
+
+Synonyms for : the final
+* Ponting cleared 9.915013633335034E-4
+* for the 9.78264795404179E-4
+
+Synonyms for : was run
+* Wilson, C 0.0010684596467676417
+* overs international, 7.57335776437614E-4
+
 
 3.Take home Question
 
