@@ -61,6 +61,26 @@ b.Find out the top TF-IDF words for the lemmatized input
 
 c.Find out the top TF-IDF words for the n-gram based input.
 
+* (fat trout,0.9162907318741551)
+* (caught a,0.9162907318741551)
+* (bear caught,0.9162907318741551)
+* (fine fat,0.9162907318741551)
+* (the park,0.9162907318741551)
+* (the fine,0.9162907318741551)
+* (dog saw,0.9162907318741551)
+* (trout in,0.9162907318741551)
+* (saw the,0.9162907318741551)
+* (bear saw,0.9162907318741551)
+* (started chasing,0.9162907318741551)
+* (a fish,0.9162907318741551)
+* (John in,0.9162907318741551)
+* (fish in,0.9162907318741551)
+* (saw John,0.9162907318741551)
+* (dog started,0.9162907318741551)
+* (chasing John.,0.9162907318741551)
+* (The dog,0.5108256237659907)
+* (the rocky,0.5108256237659907)
+* (rocky brook.,0.5108256237659907)
 
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
