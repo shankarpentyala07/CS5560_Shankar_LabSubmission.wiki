@@ -68,17 +68,26 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 
+### For Task2,I have extracted only the top 4 TF-IDF words and applied w2v to get 2 synonyms for each word
+
+Stopwords Removal code:
+
+
+
 a.Try without NLP
 
 Synonyms for : caught
 * bat 8.892976439981556E-4
 * Wilson 8.418902373604468E-4
+
 Synonyms for : Zealand
 * he 8.89856837528075E-4
 * batsmen. 8.748549087219365E-4
+
 Synonyms for : final
 * 41st 7.774120465481395E-4
 * of 7.401676544272775E-4
+
 Synonyms for : balls
 * Ricky 0.001006537883651947
 * tempo. 8.329534256350477E-4
@@ -91,12 +100,15 @@ b.Try with Lemmatization
 Synonyms for : add
 * Christchurch 7.098178672006823E-4
 * any 6.625702802672622E-4
+
 Synonyms for : wicket
 * series, 8.894026090080249E-4
 * Daryl 6.983556168429834E-4
+
 Synonyms for : six
 * leg 9.353311320331231E-4
 * time 9.161207129391616E-4
+
 Synonyms for : final
 * 41st 7.774120465481395E-4
 * of 7.401676544272775E-4
