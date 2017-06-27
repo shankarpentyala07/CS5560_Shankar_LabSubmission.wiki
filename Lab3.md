@@ -17,9 +17,53 @@ Tasks:
 
 a.Find out the top TF-IDF words for the above input.
 
+(fine,0.9162907318741551)
+(started,0.9162907318741551)
+(park,0.9162907318741551)
+(John.,0.9162907318741551)
+(fat,0.9162907318741551)
+(caught,0.9162907318741551)
+(chasing,0.9162907318741551)
+(fish,0.9162907318741551)
+(a,0.9162907318741551)
+(trout,0.9162907318741551)
+(John,0.9162907318741551)
+(rocky,0.5108256237659907)
+(little,0.5108256237659907)
+(saw,0.5108256237659907)
+(brook.,0.5108256237659907)
+(bear,0.5108256237659907)
+(dog,0.5108256237659907)
+(in,0.22314355131420976)
+(the,0.22314355131420976)
+(The,0.0)
+
 b.Find out the top TF-IDF words for the lemmatized input
 
-c.Find out the top TF-IDF words for the n-gram based input.Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
+(fine,0.9162907318741551)
+(park,0.9162907318741551)
+(fat,0.9162907318741551)
+(catch,0.9162907318741551)
+(fish,0.9162907318741551)
+(chase,0.9162907318741551)
+(start,0.9162907318741551)
+(a,0.9162907318741551)
+(trout,0.9162907318741551)
+(see,0.5108256237659907)
+(rocky,0.5108256237659907)
+(little,0.5108256237659907)
+(brook,0.5108256237659907)
+(John,0.5108256237659907)
+(bear,0.5108256237659907)
+(dog,0.5108256237659907)
+(.,0.22314355131420976)
+(in,0.22314355131420976)
+(the,0.0)
+
+c.Find out the top TF-IDF words for the n-gram based input.
+
+
+Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 2.In Class Question
 
