@@ -174,28 +174,35 @@ Synonyms for : was run
 ### Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram 
 ### approaches. Use the diagram to guide you
 
-* Question & Answer 1
+* Question  1
 
 ![Task3_1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Matchesconducted.JPG)
 
+* Answer 1
+
 ![Task3_2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/matchesanswer.JPG)
 
-* Question & Answer 2
+* Question 2
 
+![abc](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationques.JPG)
 
-![Task3_4]![abc](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationques.JPG)
+* Answer 2
 
 ![a1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationans.JPG)
 
-* Question & Answer 3
+* Question 3
 
-![Task3_6]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personanswers.JPG)
+![i1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
 
-* Question & Answer 4
+* Answer 3
+![i2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personanswers.JPG)
 
-![Task3_7]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwords.JPG)
+* Question 4
 
-![Task3_8]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwords.JPG)
+![i3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwordsques.JPG)
+
+* Answer 4
+
+![i5](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwords.JPG)
+
+
