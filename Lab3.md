@@ -17,9 +17,9 @@ Tasks:
 
 ### a.Find out the top TF-IDF words for the above input.
 
-+ (fine,0.9162907318741551)
-+ (started,0.9162907318741551)
-+ (park,0.9162907318741551)
+* (fine,0.9162907318741551)
+* (started,0.9162907318741551)
+* (park,0.9162907318741551)
 * (John.,0.9162907318741551)
 * (fat,0.9162907318741551)
 * (caught,0.9162907318741551)
@@ -183,7 +183,7 @@ Synonyms for : was run
 * Question & Answer 2
 
 ![Task3_3]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizat
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationques.JPG)
 
 ![Task3_4]
 (https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationans.JPG)
@@ -194,12 +194,12 @@ Synonyms for : was run
 (https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
 
 ![Task3_6]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personanswers.JPG)
 
 * Question & Answer 4
 
 ![Task3_7]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/significantwordsques.JPG)
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwords.JPG)
 
 ![Task3_8]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/significantwordsans.JPG)
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Significantwords.JPG)
