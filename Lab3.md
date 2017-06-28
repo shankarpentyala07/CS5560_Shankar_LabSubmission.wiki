@@ -173,3 +173,33 @@ Synonyms for : was run
 ### Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from 
 ### Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram 
 ### approaches. Use the diagram to guide you
+
+* Question & Answer 1
+
+![Task3_1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Matchesconducted.JPG)
+
+![Task3_2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/matchesanswer.JPG)
+
+* Question & Answer 2
+
+![Task3_3]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizat
+
+![Task3_4]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationans.JPG)
+
+* Question & Answer 3
+
+![Task3_5]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
+
+![Task3_6]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
+
+* Question & Answer 4
+
+![Task3_7]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/significantwordsques.JPG)
+
+![Task3_8]
+(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/significantwordsans.JPG)
