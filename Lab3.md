@@ -90,9 +90,6 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 ### For Task2,I have extracted only the top 4 TF-IDF words and applied w2v to get 2 synonyms for each word
 
-Stopwords Removal code:
-
-
 
 ### a.Try without NLP
 
@@ -195,6 +192,7 @@ Synonyms for : was run
 ![i1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personsquestion.JPG)
 
 * Answer 3
+
 ![i2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/personanswers.JPG)
 
 * Question 4
