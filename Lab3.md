@@ -96,6 +96,8 @@ Stopwords Removal code:
 
 ### a.Try without NLP
 
+![2_1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_1.JPG)
+
 Synonyms for : caught
 * bat 8.892976439981556E-4
 * Wilson 8.418902373604468E-4
@@ -112,10 +114,12 @@ Synonyms for : balls
 * Ricky 0.001006537883651947
 * tempo. 8.329534256350477E-4
 
-
+* Output
+![2_2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_1_output.JPG)
 
 ### b.Try with Lemmatization
 
+![2_3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_2.JPG)
 
 Synonyms for : add
 * Christchurch 7.098178672006823E-4
@@ -133,7 +137,17 @@ Synonyms for : final
 * 41st 7.774120465481395E-4
 * of 7.401676544272775E-4
 
+* Output
+
+![2_4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_2_output.JPG)
+
 ### c.Try with NGrams 
+ * Ngram filtering phase
+![2_5](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_3_1.JPG)
+
+* W2v phase for NGram
+
+![2_6](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_3_2.JPG)
 
 Synonyms for : New Zealand
 * by Hamish 7.477085739495303E-4
@@ -151,6 +165,9 @@ Synonyms for : was run
 * Wilson, C 0.0010684596467676417
 * overs international, 7.57335776437614E-4
 
+* Output:
+
+![2_8](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/Task2_3_output.JPG)
 
 
 ### Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from 
