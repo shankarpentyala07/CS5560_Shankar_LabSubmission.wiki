@@ -182,10 +182,9 @@ Synonyms for : was run
 
 * Question & Answer 2
 
-![Task3_3]
-(https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationques.JPG)
 
-![Task3_4]
+![Task3_4]![abc](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationques.JPG)
+
 (https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/organizationans.JPG)
 
 * Question & Answer 3
