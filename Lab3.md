@@ -84,6 +84,12 @@ Tasks:
 
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
+*TF-IDF
+
+ ![mr1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/MR1.jpeg)
+
+
+
 2.In Class Question
 
 ### Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
