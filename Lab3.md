@@ -89,6 +89,10 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
  ![mr1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/MR1.jpeg)
 
 
+*W2V
+ 
+![mr2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab3/Documentation/MR2.jpeg)
+
 
 2.In Class Question
 
