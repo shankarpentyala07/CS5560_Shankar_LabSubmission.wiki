@@ -1,21 +1,21 @@
-Lab 3 Assignment:
+### Lab 3 Assignment:
 
 1.In Class Question
 Generate the output (changes or transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
 
-Input: 
+### Input: 
 
-Doc#1: The dog saw John in the park
+### Doc#1: The dog saw John in the park
 
-Doc#2: The little bear saw the fine fat trout in the rocky brook.
+### Doc#2: The little bear saw the fine fat trout in the rocky brook.
 
-Doc#3: The dog started chasing John.
+### Doc#3: The dog started chasing John.
 
-Doc#4: The little bear caught a fish in the rocky brook.
+### Doc#4: The little bear caught a fish in the rocky brook.
 
 Tasks:
 
-a.Find out the top TF-IDF words for the above input.
+### a.Find out the top TF-IDF words for the above input.
 
 + (fine,0.9162907318741551)
 + (started,0.9162907318741551)
@@ -38,7 +38,7 @@ a.Find out the top TF-IDF words for the above input.
 * (the,0.22314355131420976)
 * (The,0.0)
 
-b.Find out the top TF-IDF words for the lemmatized input
+### b.Find out the top TF-IDF words for the lemmatized input
 
 * (fine,0.9162907318741551)
 * (park,0.9162907318741551)
@@ -59,7 +59,7 @@ b.Find out the top TF-IDF words for the lemmatized input
 * (in,0.22314355131420976)
 * (the,0.0)
 
-c.Find out the top TF-IDF words for the n-gram based input.
+### c.Find out the top TF-IDF words for the n-gram based input.
 
 * (fat trout,0.9162907318741551)
 * (caught a,0.9162907318741551)
@@ -86,7 +86,7 @@ Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
 2.In Class Question
 
-Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+### Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
 
 ### For Task2,I have extracted only the top 4 TF-IDF words and applied w2v to get 2 synonyms for each word
 
@@ -94,7 +94,7 @@ Stopwords Removal code:
 
 
 
-a.Try without NLP
+### a.Try without NLP
 
 Synonyms for : caught
 * bat 8.892976439981556E-4
@@ -114,7 +114,7 @@ Synonyms for : balls
 
 
 
-b.Try with Lemmatization
+### b.Try with Lemmatization
 
 
 Synonyms for : add
@@ -133,7 +133,7 @@ Synonyms for : final
 * 41st 7.774120465481395E-4
 * of 7.401676544272775E-4
 
-c.Try with NGrams 
+### c.Try with NGrams 
 
 Synonyms for : New Zealand
 * by Hamish 7.477085739495303E-4
@@ -152,6 +152,7 @@ Synonyms for : was run
 * overs international, 7.57335776437614E-4
 
 
-3.Take home Question
 
-Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you
+### Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from 
+### Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram 
+### approaches. Use the diagram to guide you
