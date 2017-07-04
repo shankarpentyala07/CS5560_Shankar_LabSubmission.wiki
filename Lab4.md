@@ -12,26 +12,31 @@ c.Extract Synonyms using WordNet
 
 Sample output:
 
-it---Synonym ---EE,IT,aeronautical engineering,architectural engineering,bioengineering,bionics,biotechnology,chemical engineering,civil engineering,computer science
-24---Synonym ---10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
-run---Synonym ---Golden Age,Indian summer,MOT,MOT test,Ministry of Transportation test,Olympiad,Platonic year,Saint Martin's summer,Snellen test,addition
-out---Synonym ---backsliding,default,error,failing,flunk,lapse,lapsing,loss,misplay,naught
-final---Synonym ---bar exam,bar examination,boxing match,chess match,cockfight,comp,comprehensive,comprehensive examination,cricket match,cup final
-ball---Synonym ---1-hitter,2-hitter,3-hitter,4-hitter,5-hitter,BB,BB shot,Ball,Frisbee,Lego
-final---Synonym ---bar exam,bar examination,boxing match,chess match,cockfight,comp,comprehensive,comprehensive examination,cricket match,cup final
-nine---Synonym ---0,1,2,3,4,5,6,7,8,9
-cost---Synonym ---GDP,GNP,assessment,average cost,book value,borrowing cost,capital expenditure,charge,cost of living,cost overrun
-as---Synonym ---AS,Ac,American Samoa,Ar,As,At,B,Bh,Br,C
-century---Synonym ---10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
-he---Synonym ---A,Ac,Ar,As,At,B,Bh,Br,C,Cl
-fell---Synonym ---asphyxiation,beheading,coup de grace,cowhide,death,deathblow,decapitation,despatch,dispatch,electrocution
-a---Synonym ---A,AB,ADP,AMP,ATP,B,C,D,E,F
-catch---Synonym ---Jack of all trades,addition,address,adult female,adult male,air bag,airbrake,apprehension,arrest,arrester
-leaving---Synonym ---French leave,abidance,acquiring,action,activity,actuation,assessment,assumption,boarding,breaking away
-add---Synonym ---ADD,ADHD,Chinese restaurant syndrome,Conn's syndrome,Ekbom syndrome,FAS,Fallot's syndrome,Fallot's tetralogy,Gilles de la Tourette syndrome,Gulf War syndrome
-23---Synonym ---10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
-13---Synonym ---10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
+stand-----BW defence,BW defense,Lord's table,Parsons table,air defense,altar,ambo,andiron,angle,anomaly
 
+first-----archidiaconate,arrival time,back,baronetcy,barony,beginning,billionth,birth,catcher,center
+
+international-----International,Naziism,Nazism,communism,national socialism
+
+a-----A,AB,ADP,AMP,ATP,B,C,D,E,F
+
+lesson-----burden,catechesis,catechetical instruction,classroom project,classwork,connotation,core,dance lesson,deterrent example,effect
+
+as-----AS,Ac,American Samoa,Ar,As,At,B,Bh,Br,C
+
+six-----0,1,2,3,4,5,6,7,8,9
+
+end-----Z,above,acculturation,action,activeness,activity,agency,aim,annulment,antagonism
+
+he-----A,Ac,Ar,As,At,B,Bh,Br,C,Cl
+
+cost-----GDP,GNP,assessment,average cost,book value,borrowing cost,capital expenditure,charge,cost of living,cost overrun
+
+fifty-----10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
+
+spinner-----author,backboard,ball,basketball backboard,basketmaker,basketweaver,beer maker,belt maker,billiard table,bookmaker
+
+first-----archidiaconate,arrival time,back,baronetcy,barony,beginning,billionth,birth,catcher,center
 
 d.Group the Data into LDA in below given pipeline and compare results
 
