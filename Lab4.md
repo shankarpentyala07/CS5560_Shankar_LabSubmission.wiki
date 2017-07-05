@@ -7,42 +7,26 @@ a.Extract Triplets using OpenIE
 
 ![2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task12.JPG)
 
-###Output
+### Output
 
 ![3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task13.JPG)
 
 
 b.Extract Semantic Meaning using ConceptNet
 
+![4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task21.JPG)
+
+### output
+
+![5](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task22.JPG)
+
 c.Extract Synonyms using WordNet
 
-Sample output:
+![7](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task31.JPG)
 
-stand-----BW defence,BW defense,Lord's table,Parsons table,air defense,altar,ambo,andiron,angle,anomaly
+### output
 
-first-----archidiaconate,arrival time,back,baronetcy,barony,beginning,billionth,birth,catcher,center
-
-international-----International,Naziism,Nazism,communism,national socialism
-
-a-----A,AB,ADP,AMP,ATP,B,C,D,E,F
-
-lesson-----burden,catechesis,catechetical instruction,classroom project,classwork,connotation,core,dance lesson,deterrent example,effect
-
-as-----AS,Ac,American Samoa,Ar,As,At,B,Bh,Br,C
-
-six-----0,1,2,3,4,5,6,7,8,9
-
-end-----Z,above,acculturation,action,activeness,activity,agency,aim,annulment,antagonism
-
-he-----A,Ac,Ar,As,At,B,Bh,Br,C,Cl
-
-cost-----GDP,GNP,assessment,average cost,book value,borrowing cost,capital expenditure,charge,cost of living,cost overrun
-
-fifty-----10,100,1000,10000,100000,1000000,1000000000,1000000000000,11,12
-
-spinner-----author,backboard,ball,basketball backboard,basketmaker,basketweaver,beer maker,belt maker,billiard table,bookmaker
-
-first-----archidiaconate,arrival time,back,baronetcy,barony,beginning,billionth,birth,catcher,center
+![8](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task32.JPG)
 
 d.Group the Data into LDA in below given pipeline and compare results
 
