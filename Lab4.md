@@ -72,16 +72,32 @@ Report your insights on each of the task.
 
 ### Q1
 
+![q1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q1.JPG)
+
 ### A1
+
+![A1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A1.JPG)
 
 ### Q2
 
+![q2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q2.JPG)
+
 ### A2
+
+![A2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A2.JPG)
 
 ### Q3
 
+![q3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q3.JPG)
+
 ### A3
+
+![A3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A3.JPG)
 
 ### Q4
 
+![q4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q4.JPG)
+
 ### A4
+
+![A4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A4.JPG)
