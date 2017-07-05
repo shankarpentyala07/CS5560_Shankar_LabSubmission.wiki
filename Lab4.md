@@ -28,14 +28,42 @@ c.Extract Synonyms using WordNet
 
 ![8](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task32.JPG)
 
-d.Group the Data into LDA in below given pipeline and compare results
+### d.Group the Data into LDA in below given pipeline and compare results
 
-i.Data=>LDA
+### i.Data=>LDA
 
-ii.Data=> NLP =>LDA
+![9](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task41.JPG)
 
-iii.Data=>NLP=>StopWord=>LDA
+### Output
 
-iv.Data=>NLP=>StopWord=>TFIDF=>LDA
+![10](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task41op.JPG)
+
+### ii.Data=> NLP =>LDA
+
+![11](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task42.JPG)
+
+![12](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task421.JPG)
+
+### output
+
+![13](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task42op.JPG)
+
+### iii.Data=>NLP=>StopWord=>LDA
+
+![14](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task43.JPG)
+
+### output
+
+![15](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task43output.JPG)
+
+### iv.Data=>NLP=>StopWord=>TFIDF=>LDA
+
+![16](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Task44.JPG)
+
+### output
+
+![17](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Topic44output.JPG)
 
 Report your insights on each of the task.
+
+### The output for the lemmatised,stopword removed and TFIDF seems to be the best for topic extraction
