@@ -67,3 +67,6 @@ c.Extract Synonyms using WordNet
 Report your insights on each of the task.
 
 ### The output for the lemmatised,stopword removed and TFIDF seems to be the best for topic extraction
+
+### Q & A System
+
