@@ -1,3 +1,12 @@
+### Conduct  and compare K-Means vs LDA 
+
+### K-Means : 
+
+![4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Kmeans.JPG)
+
+### LDA : 
+
+
 ### Conduct and compare Different Feature Vectors
 
 1)FV1: Data => NLP => TF==> Feature Vector
