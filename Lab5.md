@@ -148,7 +148,53 @@ b.Report on the results on clustering your questions/answers datasets:  K-Means 
 
 c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+### 1)FV1: Data => NLP => TF==> Feature Vector 
+
+### Naive Bayes 
+### Training Dataset Feature Vector
+
+![11](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![12](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TF_AFV.JPG)
+
+### Naive Bayes Result for Model built with Train Data set and prediction for test data set
+
+![13](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TF_Result.JPG)
+
+### Random Forest 
+
+### Training Dataset Feature Vector
+
+![14](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TF_QFV.JPG)
+
+
+### Test Dataset Feature Vector
+
+![15](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TF_AFV.JPG)
+
+
+### Random Forest Result for Model built with Train Data set and prediction for test data set
+
+![16](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TF_Result.JPG)
+
+### Decision Tree
+
+### Training Dataset Feature Vector
+
+![17](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TF_QFV.JPG)
+
+
+
+### Test Dataset Feature Vector
+![18](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TF_AFV.JPG)
+
+
+### Decision Tree  Result for Model built with Train Data set and prediction for test data set
+
+![19](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TF_Result.JPG)
+
 2)FV2: Data => NLP => TFIDF => Feature Vector 
 3)FV3: Data => TFIDF  => Feature Vector
 
