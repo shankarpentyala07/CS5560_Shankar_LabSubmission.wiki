@@ -2,13 +2,17 @@
 
 1)FV1: Data => NLP => TF==> Feature Vector
 
+![1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/FV_TF.JPG)
+
 
 
 2)FV2: Data => NLP => TFIDF => Feature Vector
 
+![2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/FV_NLP_TFIDF.JPG)
 
 3)FV3: Data => TFIDF  => Feature Vector
 
+![3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/FV_TFIDF.JPG)
 
 Conduct and compare the following Classification Algorithms using different feature vectors (FV1, FV2, FV3)
 
