@@ -195,14 +195,97 @@ c.Report on the results on the different Feature Vectors used in classification 
 
 ![19](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TF_Result.JPG)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
-3)FV3: Data => TFIDF  => Feature Vector
+### 2)FV2: Data => NLP => TFIDF => Feature Vector 
 
-d.Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
-1)Random Forest 
+### Random Forest 
 
-2)Naïve Bayes 
+### Training Dataset Feature Vector
 
-3)Decision Tree
+![20](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_NLP_TFIDF_QFV.JPG)
 
-.Report your insights on each of the task.
+### Test Dataset Feature Vector
+
+![21](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_NLP_TFIDF_AFV.JPG)
+
+### Random Forest  Result for Model built with Train Data set and prediction for test data set
+
+![22](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_NLP_TFIDF_Result.JPG)
+
+### Naïve Bayes
+
+### Training Dataset Feature Vector
+
+![23](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_NLP_TFIDF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![24](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_NLP_TFIDF_AFV.JPG)
+
+### Naive Bayes  Result for Model built with Train Data set and prediction for test data set 
+
+![25](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_NLP_TFIDF_Result.JPG)
+
+### Decision Tree
+
+### Training Dataset Feature Vector
+
+![26](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_NLP_TFIDF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![27](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_NLP_TFIDF_AFV.JPG)
+
+### Decision Tree  Result for Model built with Train Data set and prediction for test data set
+
+![28](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_NLP_TFIDF_Result.JPG)
+
+### 3)FV3: Data => TFIDF  => Feature Vector
+
+### Random Forest 
+
+### Training Dataset Feature Vector
+
+![29](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TFIDF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![30](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TFIDF_AFV.JPG)
+
+### Random Forest  Result for Model built with Train Data set and prediction for test data set
+
+![31](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_RF_TFIDF_Result.JPG)
+
+### Naïve Bayes 
+
+
+### Training Dataset Feature Vector
+
+![32](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TFIDF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![33](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TFIDF_AFV.JPG)
+
+### Naive Bayes  Result for Model built with Train Data set and prediction for test data set
+
+![34](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_NB_TFIDF_Result.JPG)
+
+### Decision Tree
+
+### Training Dataset Feature Vector
+
+![37](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TFIDF_QFV.JPG)
+
+### Test Dataset Feature Vector
+
+![38](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TFIDF_AFV.JPG)
+
+### Decision Tree  Result for Model built with Train Data set and prediction for test data set
+
+![39](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_DT_TFIDF_Result.JPG)
+
+
+
+### Report your insights on each of the task.
+
+### The Data -> NLP ->TFIDF feature vector for both model and test data set has more accurate results than the other feature vectors.
