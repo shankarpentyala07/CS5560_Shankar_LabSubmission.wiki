@@ -122,6 +122,30 @@ Questions into one of the following 7 categories:
 
 b.Report on the results on clustering your questions/answers datasets:  K-Means vs LDA 
 
+### K-Means 
+
+### Train Dataset: 
+
+![6](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_Kmeans_Train.JPG)
+
+### Test DataSet:
+
+![7](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_Kmeans_Test.JPG)
+
+### LDA : 
+
+### Training Dataset a : 
+
+![8](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_LDA_Train1.JPG) 1: 
+
+### Training Dataset b : 
+
+![9](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_LDA_Train2.JPG)
+
+### Test Dataset : 
+
+![10](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Yahoo_LDA_Test.JPG)
+
 c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets
 
 1)FV1: Data => NLP => TF==> Feature Vector 
