@@ -5,7 +5,7 @@
 ![4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Kmeans.JPG)
 
 ### LDA : 
-
+![4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab5/Documentation/Kmeans.JPG)
 
 ### Conduct and compare Different Feature Vectors
 
