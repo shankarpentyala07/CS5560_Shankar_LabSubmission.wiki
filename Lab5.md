@@ -289,3 +289,29 @@ c.Report on the results on the different Feature Vectors used in classification 
 ### Report your insights on each of the task.
 
 ### The Data -> NLP ->TFIDF feature vector for both model and test data set has more accurate results than the other feature vectors.
+
+### Q & A System
+
+### Q1
+
+![q1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q1.JPG)
+
+### A1
+
+![A1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A1.JPG)
+
+### Q2
+
+![q2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q2.JPG)
+
+### A2
+
+![A2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A2.JPG)
+
+### Q3
+
+![q3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/Q3.JPG)
+
+### A3
+
+![A3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab4/Documentation/A3.JPG)
