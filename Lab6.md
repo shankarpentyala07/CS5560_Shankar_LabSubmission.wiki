@@ -34,6 +34,12 @@
 
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
 
+### Triplets
+![21](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/2-triplet.PNG)
+
+### RDF
+![22](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/2-triplet2.PNG)
+
 ### iii.Formulate 5 valid and informative queries and execute them. Report the results Visualize ontologies and report them from (i) and (ii) questions
  ### Query 1
 ![11](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/2-1.PNG)
