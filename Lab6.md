@@ -32,6 +32,8 @@
 
 ### b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. The test data contains 1,874 questions that are unlabeled). 
 
+![31](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/2-vis.PNG)
+
 ### ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
 
 ### Triplets
