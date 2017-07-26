@@ -37,3 +37,48 @@
 ### vi.Visualize ontologies and report about your results/observations fromthe steps 1-5
 
 ![6](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/6.JPG)
+
+
+
+### i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets
+### a.Your own data
+### b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/
+### c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 
+### categories. The test datacontains 1,874 questions that are unlabeled). 
+
+![b1](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b1.JPG)
+
+![b2](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b2.JPG)
+
+### Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your
+### ontology
+
+![b21](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b21.JPG)
+
+
+![b22](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b22.JPG)
+
+![b3](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b3.JPG)
+
+![b4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b4.JPG)
+
+
+
+### Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping 
+### questions to DL queries. Report the results
+
+### Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets
+![b41](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b41.JPG)
+
+![b42](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b42.JPG)
+
+![b43](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b43.JPG)
+
+
+### Visualize ontologies 
+
+![6](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/6.JPG)
+
+
+
+
