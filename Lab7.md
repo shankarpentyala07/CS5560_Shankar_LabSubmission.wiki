@@ -64,8 +64,7 @@
 
 
 
-### Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping 
-### questions to DL queries. Report the results
+
 
 ### Conduct Machine Learning Tasks with the Yahoo Questions/Answers datasets
 ![b41](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b41.JPG)
