@@ -62,7 +62,25 @@
 
 ![b4](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab7/Documentation/b4.JPG)
 
+### Queries With Front End
 
+![a](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q1.PNG)
+
+![b](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q2.PNG)
+
+![c](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q3.PNG)
+
+![d](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q4.PNG)
+
+![e](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q5.PNG)
+
+![f](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q6.PNG)
+
+![g](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q7.PNG)
+
+![h](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q8.PNG)
+
+![i](https://github.com/shankarpentyala07/CS5560_Shankar_LabSubmission/blob/master/LabAssignments/Lab6/Documentation/Q9.PNG)
 
 
 
